@@ -1,0 +1,24 @@
+board=16x16   density=30%   seed=23   limit=32
+method         turn   popped   peak
+BFS              15      592    104
+Dijkstra         15      592    104
+A*               15       87    111
+Reactive       FAIL        -      -
+Gift delivered at (8, 8) on turn 15.
+S=start  M=mascot at turn 0  G=delivery  +=walk  o=parade  #=wall
+. . . # # # # . . # . . . . # .
+. S + + + + # . . . # . # . # .
+. . # . . + + + . . # . . # # #
+. . # # . # . + # # . . . . . .
+. . . . . # . + + # . . . . . #
+. # . # . . . . + . . . # # . #
+. . # . . . . . + . . . # # . #
+. . # # . # . . + . # . # . . .
+# . . . # . # . G o o o o o o #
+# . . . . . . . o # . # . . o #
+# # . . . . . . o # . # . . o .
+# . . . # # . . o # . . . . M .
+# . # # . . . # o . # # . . o .
+. . # . . # . . o . . . . . o .
+. . . # . . # # o o o o o o o .
+. . . . # . # . . . . # . # . #
